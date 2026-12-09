@@ -1,20 +1,20 @@
 {
-  "name": "openbb_fred",
-  "package": "openbb-fred",
-  "version": "1.0.0",
-  "title": "مكتبة openbb_fred — مكتبة openbb_fred للغة APL للغة APL",
-  "description": "مكتبة openbb_fred للغة APL. كلمات عربية للغة APL تلف حزمة openbb_fred.",
-  "entry": "openbb_fred_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openbb-fred"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openbb_fred"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_fred"
+ "name": "openbb_fred",
+ "package": "openbb-fred",
+ "version": "1.0.0",
+ "title": "مكتبة openbb_fred للغة APL",
+ "description": "مكتبة openbb_fred للغة APL. كلمات عربية للغة APL تلف حزمة openbb_fred.",
+ "entry": "openbb_fred_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openbb-fred"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openbb_fred"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openbb_fred"
 }
